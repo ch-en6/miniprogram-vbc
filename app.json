@@ -124,7 +124,6 @@
     "van-collapse-item": "@vant/weapp/collapse-item/index",
     "van-search": "@vant/weapp/search/index",
     "van-picker": "@vant/weapp/picker/index",
-    "van-uploader": "@vant/weapp/uploader/index",
     "van-progress": "@vant/weapp/progress/index",
     "van-count-down": "@vant/weapp/count-down/index"
   },
