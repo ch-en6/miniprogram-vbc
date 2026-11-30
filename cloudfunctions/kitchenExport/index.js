@@ -238,9 +238,9 @@ async function actionExportPersonStatRange(event) {
     }
     const mealType = Number(r.meal_type)
     const qty = Number(r.quantity) || 0
-    if (mealType === 1) p.records[date].breakfast = qty
-    if (mealType === 2) p.records[date].lunch = qty
-    if (mealType === 3) p.records[date].dinner = qty
+    if (mealType === 0) p.records[date].breakfast = qty
+    if (mealType === 1) p.records[date].lunch = qty
+    if (mealType === 2) p.records[date].dinner = qty
   })
 
   const persons = Array.from(personMap.values())
